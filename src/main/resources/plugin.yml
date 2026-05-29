@@ -1,0 +1,7 @@
+name: CrossServerNameComplete
+version: 1.0.2
+main: cn.ellan.velocitytabcomplete.CrossServerNameCompletePlugin
+api-version: '1.21'
+author: Ellan
+description: Supplies Velocity-wide player name tab completion for selected commands.
+folia-supported: true
